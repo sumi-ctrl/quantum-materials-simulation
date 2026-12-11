@@ -1,0 +1,5 @@
+run,TOLDEE,SCF_cycles,final_energy_hartree,final_abs_DETOT_hartree,energy_minus_DE9_hartree
+HF default,6,5,-274.66419186164,5.45E-8,-3.9E-10
+DE7,7,6,-274.66419186147,1.74E-10,-2.2E-10
+DE8,8,7,-274.66419186125,2.18E-10,0E-11
+DE9,9,7,-274.66419186125,2.18E-10,0E-11

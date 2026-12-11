@@ -1,0 +1,153 @@
+{
+  "context": "Selected numerical results from a taught computational chemistry laboratory, November–December 2026.",
+  "selection": "Column whitelists remove local paths and identifiers. Source hashes identify private source tables; source files are not distributed.",
+  "metadata_correction": "The MgO basis is the supplied explicit 18-AO basis. A stale STO-3G label in the original cross-material comparison table was not propagated; energies were not changed.",
+  "material_summary_limit": "Methods, bases, geometries and sampled paths differ. This is a descriptive comparison, not a controlled material-only benchmark.",
+  "files": [
+    {
+      "file": "mgo_scf_summary.csv",
+      "source_relative_to_investigation": "analysis/01_scf_convergence/scf_summary.csv",
+      "source_sha256": "bd269c0641673c046d8af0a6a9c335e8ba91d4a47b4bbe423b057829933c542b",
+      "rows": 4,
+      "columns": [
+        "run",
+        "TOLDEE",
+        "SCF_cycles",
+        "final_energy_hartree",
+        "final_abs_DETOT_hartree",
+        "energy_minus_DE9_hartree"
+      ]
+    },
+    {
+      "file": "mgo_scf_cycles.csv",
+      "source_relative_to_investigation": "analysis/01_scf_convergence/scf_cycle_data.csv",
+      "source_sha256": "943c8d549dcbcc14d04613a6e8538a89be0375b2e5e009c94623f21ebbd7e8df",
+      "rows": 29,
+      "columns": [
+        "run",
+        "TOLDEE",
+        "cycle",
+        "ETOT_hartree",
+        "DETOT_hartree"
+      ]
+    },
+    {
+      "file": "mgo_basis.csv",
+      "source_relative_to_investigation": "05_MgO_basis_comparison/analysis/basis_summary.csv",
+      "source_sha256": "44d6e7a73cb57151eb04a8d95c59294297aaf6ea2665bd923385fe9bdae6434a",
+      "rows": 3,
+      "columns": [
+        "basis",
+        "number_of_AOs",
+        "energy_run1_hartree",
+        "repeat_energy_span_hartree",
+        "SCF_cycles_min",
+        "SCF_cycles_max",
+        "timing_repetitions",
+        "median_wall_time_s",
+        "min_wall_time_s",
+        "max_wall_time_s"
+      ]
+    },
+    {
+      "file": "mgo_functionals.csv",
+      "source_relative_to_investigation": "07_MgO_DFT_comparison/analysis/functional_run_summary.csv",
+      "source_sha256": "5ba7934fb18b5c1557fccebb49e2ab5db4dd29b37fa2edc4ddf5061b651b17b8",
+      "rows": 6,
+      "columns": [
+        "method",
+        "a_conventional_angstrom",
+        "reference_a_angstrom",
+        "signed_deviation_percent",
+        "final_reported_gap_eV",
+        "wall_time_seconds"
+      ]
+    },
+    {
+      "file": "si_functionals.csv",
+      "source_relative_to_investigation": "15_Si_DFT_comparison/analysis/functional_summary.csv",
+      "source_sha256": "4339838b5dfd8e94ea82b1c13cc68c94156748dc3e8111a7b18021ca8cbf519b",
+      "rows": 6,
+      "columns": [
+        "method",
+        "basis",
+        "conventional_a_angstrom",
+        "reference_a_angstrom",
+        "signed_deviation_percent",
+        "final_reported_mesh_gap_eV",
+        "wall_time_seconds"
+      ]
+    },
+    {
+      "file": "graphene_bands.csv",
+      "source_relative_to_investigation": "30_Graphene_band_structures/analysis/Graphene_Q2_eigenvalues.csv",
+      "source_sha256": "cc019b1419529b40b520101bcceb091e684df818a7fcf3cee51023b75d1f94ea",
+      "rows": 360,
+      "columns": [
+        "band",
+        "path_distance_inverse_angstrom",
+        "energy_minus_own_EF_eV",
+        "export_rounding_bound_eV"
+      ]
+    },
+    {
+      "file": "graphene_path.csv",
+      "source_relative_to_investigation": "30_Graphene_band_structures/analysis/Graphene_Q2_path_knots.csv",
+      "source_sha256": "b0869147ddc26468ef785107bf555fef26f37db55e5f7dec90a5a99436e40450",
+      "rows": 5,
+      "columns": [
+        "label",
+        "path_distance_inverse_angstrom"
+      ]
+    },
+    {
+      "file": "graphene_dos.csv",
+      "source_relative_to_investigation": "31_Graphene_density_of_states/analysis/Graphene_Q3_curves.csv",
+      "source_sha256": "494c9c7386dd37d1bf79eb69286472e95958f08ac0de84d9b4698250c69ac081",
+      "rows": 2002,
+      "columns": [
+        "energy_minus_own_EF_eV",
+        "C1_states_per_eV",
+        "C2_states_per_eV",
+        "total_states_per_eV"
+      ]
+    },
+    {
+      "file": "graphene_density.csv",
+      "source_relative_to_investigation": "32_Graphene_electron_density/analysis/Graphene_Q4_grid.csv",
+      "source_sha256": "7c65cf44969032b2a97bb161b175831c83d6e2811fe8f07a0c97805c77c5c5d7",
+      "rows": 40000,
+      "columns": [
+        "x_angstrom",
+        "y_angstrom",
+        "z_angstrom",
+        "density_electrons_per_bohr3"
+      ]
+    },
+    {
+      "derived_table": "material_summary.csv",
+      "source_relative_to_investigation": "10_MgO_band_structures/analysis/band_edge_summary.csv",
+      "source_sha256": "e1e5c8c7ab8643f149ccfbc7ef74c968de34e1b9459d7a8c6a35ffab00e76cbc"
+    },
+    {
+      "derived_table": "material_summary.csv",
+      "source_relative_to_investigation": "16_Si_band_structures/analysis/band_edge_summary.csv",
+      "source_sha256": "9bdf7051daa0dc2564002cac65e7d101ac62780044abf60208c3c63c87ada48a"
+    },
+    {
+      "derived_table": "material_summary.csv",
+      "source_relative_to_investigation": "20_Be_band_structures/analysis/band_analysis_summary.json",
+      "source_sha256": "955a4a54c2b81348513e146ebbe5ac176f5d785de92e09617dce10a18779785e"
+    },
+    {
+      "derived_table": "material_summary.csv",
+      "source_relative_to_investigation": "26_Urea_band_structures/analysis/band_gap_summary.csv",
+      "source_sha256": "f80a5a7745df3965ecc89ff2a87a22b3d55c565ebd932d002461e3aaf0b5d49c"
+    },
+    {
+      "derived_table": "material_summary.csv",
+      "source_relative_to_investigation": "30_Graphene_band_structures/analysis/Graphene_Q2_analysis_summary.json",
+      "source_sha256": "cbfc5bd6d34ddb06d3e9eb9eae4870984a986d89e8a0e7c159a4924d9292ebea"
+    }
+  ]
+}

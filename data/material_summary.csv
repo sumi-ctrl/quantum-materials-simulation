@@ -1,0 +1,8 @@
+material,method,basis,sampled_gap_eV,sampled_character
+MgO,HF,Explicit supplied Mg/O basis (18 AOs),19.96891252829568,Direct at Gamma on sampled path
+Si,HF,POB-DZVP,6.627262914832158,indirect
+Si,B3LYP,POB-DZVP,2.0957121231204723,indirect
+Be,LDA/PZ,STO-3G,,Metallic: bands cross Fermi level on sampled path
+Urea crystal,HF,STO-3G,17.06861413665404,indirect on sampled path
+Urea crystal,B3LYP,STO-3G,6.705946815073312,indirect on sampled path
+Graphene,B3LYP,Explicit carbon s/SP/SP/d,8.707643598699971e-05,"Near-contact at K; small positive sampled separation, physical gap unresolved"

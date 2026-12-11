@@ -1,0 +1,4 @@
+basis,number_of_AOs,energy_run1_hartree,repeat_energy_span_hartree,SCF_cycles_min,SCF_cycles_max,timing_repetitions,median_wall_time_s,min_wall_time_s,max_wall_time_s
+Supplied explicit,18,-274.66419186147,0E-11,6,6,3,3.194311499944888,3.0946784000843763,3.271366700064391
+STO-3G,14,-271.21814707843,0E-11,8,8,3,28.926344600040466,27.114560200017877,29.540053200093098
+STO-6G,14,-271.93538254494,0E-11,8,8,3,431.7285299000796,426.6875,498.4826684000436

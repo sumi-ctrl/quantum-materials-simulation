@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.env
+.env.*
+*.exe
+*.dll
+*.f9
+*.zip
+*.docx
+.DS_Store
