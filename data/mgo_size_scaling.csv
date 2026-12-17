@@ -1,0 +1,5 @@
+representation,MgO_units,total_energy_hartree,energy_per_MgO_hartree,per_MgO_residual_hartree,irreducible_k_points
+Primitive,1,-274.66427540388,-274.66427540388,0E-11,29
+2 × 1 × 1,2,-549.32855064520,-274.66427532260,8.128E-8,65
+2 × 2 × 1,4,-1098.6571006648,-274.6642751662,2.3768E-7,105
+Conventional,4,-1098.6571006635,-274.664275165875,2.38005E-7,35

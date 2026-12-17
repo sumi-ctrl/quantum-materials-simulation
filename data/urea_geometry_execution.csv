@@ -1,0 +1,3 @@
+method,geometry_evaluations,SCF_cycles_total,elapsed_seconds,all_four_geometry_tests_pass
+HF,13,67,147.75775609999982,True
+B3LYP,30,187,2526.0369477000004,True

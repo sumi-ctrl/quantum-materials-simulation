@@ -1,0 +1,9 @@
+job,projection,projection_AOs,printed_full_window_weight_states,DOS_at_EF_states_per_eV_cell,negative_samples
+atoms,Be1,5,8.0,0.07510071515837075,1
+atoms,Be2,5,8.0,0.07510071515837075,1
+atoms,total cell,10,16.0,0.15020106282351975,1
+orbitals,Be1 all AOs,5,8.0,0.07510071515837075,1
+orbitals,"s group:1,2",2,1.98926,0.002559216982241398,48
+orbitals,"px+py:3,4",2,4.00704,0.05661518504641434,58
+orbitals,pz:5,1,2.0037,0.01592622601247632,1
+orbitals,total cell,10,16.0,0.15020106282351975,1

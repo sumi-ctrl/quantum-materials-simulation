@@ -1,0 +1,5 @@
+geometry_point,stage,a_conventional_angstrom,total_energy_hartree_per_MgO,SCF_cycles,max_gradient,max_gradient_threshold,rms_gradient,max_displacement,rms_displacement
+1,initial_reference,4.21000000,-274.66419186147,6,0.020060,0.000450,0.020060,,
+2,initial_reference,4.19263551,-274.66426547322,4,0.002153,0.000450,0.002153,0.000859,0.000859
+3,initial_reference,4.19055653,-274.66426568482,3,0.000015,0.000450,0.000015,0.000006,0.000006
+4,FINALRUN,4.19057074,-274.66427540364,3,0.000205,0.000450,0.000205,0.000081,0.000081

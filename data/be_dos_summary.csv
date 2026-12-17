@@ -1,0 +1,3 @@
+key,printed_selected_states,sampled_selected_states,nominal_valence_electrons,sampled_below_EF_states,total_DOS_at_EF_states_per_eV_cell
+atoms,16.0,16.103840708834674,4,3.983925682947987,0.15020106282351975
+orbitals,16.0,16.103840708834674,4,3.983925682947987,0.15020106282351975

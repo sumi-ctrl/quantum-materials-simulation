@@ -148,6 +148,421 @@
       "derived_table": "material_summary.csv",
       "source_relative_to_investigation": "30_Graphene_band_structures/analysis/Graphene_Q2_analysis_summary.json",
       "source_sha256": "cbfc5bd6d34ddb06d3e9eb9eae4870984a986d89e8a0e7c159a4924d9292ebea"
+    },
+    {
+      "file": "mgo_populations.csv",
+      "source_relative_to_investigation": "analysis/01_scf_convergence/scf_cycle_data.csv",
+      "source_sha256": "943c8d549dcbcc14d04613a6e8538a89be0375b2e5e009c94623f21ebbd7e8df",
+      "rows": 29,
+      "columns": [
+        "run",
+        "cycle",
+        "Mg_electron_population",
+        "O_electron_population",
+        "Mg_net_charge_e",
+        "O_net_charge_e"
+      ]
+    },
+    {
+      "file": "mgo_geometry.csv",
+      "source_relative_to_investigation": "06_MgO_HF_optimisation/analysis/geometry_history.csv",
+      "source_sha256": "a45496af76dde0bed1998b121878e39117945e66c88e87d522b64c715c5e7875",
+      "rows": 4,
+      "columns": [
+        "geometry_point",
+        "stage",
+        "a_conventional_angstrom",
+        "total_energy_hartree_per_MgO",
+        "SCF_cycles",
+        "max_gradient",
+        "max_gradient_threshold",
+        "rms_gradient",
+        "max_displacement",
+        "rms_displacement"
+      ]
+    },
+    {
+      "file": "mgo_size_scaling.csv",
+      "source_relative_to_investigation": "08_MgO_size_consistency/analysis/size_consistency_summary.csv",
+      "source_sha256": "ba6b9376c56ea5aac43881e56c4e47a82fb8fd2e4dd10cde47fda742654b0ed3",
+      "rows": 4,
+      "columns": [
+        "representation",
+        "MgO_units",
+        "total_energy_hartree",
+        "energy_per_MgO_hartree",
+        "per_MgO_residual_hartree",
+        "irreducible_k_points"
+      ]
+    },
+    {
+      "file": "mgo_structures.csv",
+      "source_relative_to_investigation": "09_MgO_structure_comparison/analysis/structure_summary.csv",
+      "source_sha256": "a268e6755c28ca2b2b6541b08e4bbc68ee80ace896074c1a20d3555069a700a2",
+      "rows": 2,
+      "columns": [
+        "structure",
+        "coordination",
+        "conventional_a_angstrom",
+        "volume_per_MgO_angstrom3",
+        "nearest_Mg_O_angstrom",
+        "final_summary_energy_hartree_per_MgO",
+        "energy_difference_from_Fm3m_hartree_per_MgO"
+      ]
+    },
+    {
+      "file": "si_basis.csv",
+      "source_relative_to_investigation": "13_Si_basis_comparison/analysis/basis_timing_summary.csv",
+      "source_sha256": "b9a34d1edf31bd51c3268db949a95078b6831545826d29def9c1e3330a016915",
+      "rows": 3,
+      "columns": [
+        "basis",
+        "number_of_AOs",
+        "energy_run1_per_cell_hartree",
+        "energy_minus_STO3G_per_cell_hartree",
+        "SCF_cycles_min",
+        "SCF_cycles_max",
+        "median_wall_time_s",
+        "min_wall_time_s",
+        "max_wall_time_s",
+        "timing_repetitions"
+      ]
+    },
+    {
+      "file": "si_geometry.csv",
+      "source_relative_to_investigation": "14_Si_HF_geometry_optimisation/analysis/geometry_summary.csv",
+      "source_sha256": "fef789f7ef12d2adfd42ca3b4634465c2961d0b4de46a898db86e46120cd277d",
+      "rows": 3,
+      "columns": [
+        "basis",
+        "conventional_a_angstrom",
+        "reference_a_angstrom",
+        "signed_deviation_percent",
+        "geometry_points",
+        "total_SCF_cycles",
+        "convergence_mode",
+        "all_four_final_tests_printed_and_passed",
+        "wall_time_seconds"
+      ]
+    },
+    {
+      "file": "si_band_gaps.csv",
+      "source_relative_to_investigation": "16_Si_band_structures/analysis/band_edge_summary.csv",
+      "source_sha256": "9bdf7051daa0dc2564002cac65e7d101ac62780044abf60208c3c63c87ada48a",
+      "rows": 6,
+      "columns": [
+        "method",
+        "basis",
+        "sampled_gap_eV",
+        "minimum_sampled_direct_gap_eV",
+        "vbm_location",
+        "cbm_location",
+        "sampled_gap_classification"
+      ]
+    },
+    {
+      "file": "be_geometry.csv",
+      "source_relative_to_investigation": "19_Be_LDA_geometry/analysis/geometry_history.csv",
+      "source_sha256": "817f6ae59edf01432bde80229d67b56bbfddfb0d67477fa1e10e1a9c83868041",
+      "rows": 9,
+      "columns": [
+        "point",
+        "stage",
+        "a_angstrom",
+        "c_angstrom",
+        "c_over_a",
+        "SCF_cycles",
+        "max_gradient",
+        "max_wrapped_fractional_change"
+      ]
+    },
+    {
+      "file": "urea_molecule_geometry.csv",
+      "source_relative_to_investigation": "23_Urea_molecule_geometry/analysis/molecule_geometry_comparison.csv",
+      "source_sha256": "4c7f30e2d5cbe5dcd4deb642ed11174130fc9b40aa140dfdeb3bff86b229c210",
+      "rows": 18,
+      "columns": [
+        "key",
+        "quantity",
+        "kind",
+        "unit",
+        "method",
+        "initial",
+        "calculated",
+        "NIST_internal_coordinate_reference",
+        "signed_deviation_percent"
+      ]
+    },
+    {
+      "file": "urea_bond_changes.csv",
+      "source_relative_to_investigation": "24_Urea_crystal_fixed_cell/analysis/crystal_molecule_bonds.csv",
+      "source_sha256": "005aaf1ba73fe0e2c805990203e846ba9e8d0fc9dc00859ded215408d49cef35",
+      "rows": 14,
+      "columns": [
+        "method",
+        "bond",
+        "bond_class",
+        "molecule_angstrom",
+        "crystal_angstrom",
+        "crystal_vs_molecule_change_percent",
+        "NIST_gas_phase_reference_angstrom",
+        "molecule_gas_reference_signed_deviation_percent",
+        "crystal_gas_reference_signed_deviation_percent"
+      ]
+    },
+    {
+      "file": "urea_geometry_execution.csv",
+      "source_relative_to_investigation": "24_Urea_crystal_fixed_cell/analysis/crystal_execution_summary.csv",
+      "source_sha256": "6befec2158ba3affdd217ecd36cc08c5d04e0dcea4cddc7491dc5b7769363d8d",
+      "rows": 2,
+      "columns": [
+        "method",
+        "geometry_evaluations",
+        "SCF_cycles_total",
+        "elapsed_seconds",
+        "all_four_geometry_tests_pass"
+      ]
+    },
+    {
+      "file": "urea_dos_sampling.csv",
+      "source_relative_to_investigation": "28_Urea_DOS_sampling/analysis/dos_sampling_summary.csv",
+      "source_sha256": "3b5fe7fa85c485ea54269a382338635cd03313b16ef371095141bbd4137b57fb",
+      "rows": 14,
+      "columns": [
+        "method",
+        "case",
+        "requested_energy_points",
+        "Monkhorst_factor",
+        "Gilat_factor",
+        "Legendre_polynomials",
+        "sampled_full_window_states",
+        "full_window_residual_percent",
+        "negative_total_signed_area_states"
+      ]
+    },
+    {
+      "file": "urea_frontier_projections.csv",
+      "source_relative_to_investigation": "28_Urea_DOS_sampling/analysis/selected_comparison/selected_DOS_frontier_weights.csv",
+      "source_sha256": "8c1fa882493e9faa3afb423e6ee63257d3737194b8d02c6ffa4da5815f0fb72c",
+      "rows": 20,
+      "columns": [
+        "method",
+        "band",
+        "projection",
+        "printed_weight_states",
+        "percent_of_printed_band_weight"
+      ]
+    },
+    {
+      "file": "urea_selected_dos_summary.csv",
+      "source_relative_to_investigation": "28_Urea_DOS_sampling/analysis/selected_comparison/selected_DOS_summary.csv",
+      "source_sha256": "06132b4f6d1d663c0a2fed7484a9728c780d55f4a5c11a49992b489556f60535",
+      "rows": 2,
+      "columns": [
+        "method",
+        "energy_samples",
+        "energy_spacing_eV",
+        "printed_full_window_states",
+        "sampled_full_window_states",
+        "full_window_residual_percent",
+        "printed_occupied_valence_states",
+        "negative_total_samples",
+        "minimum_total_DOS_states_per_eV_cell"
+      ]
+    },
+    {
+      "file": "mgo_dos.csv",
+      "source_relative_to_investigation": "11_MgO_density_of_states/analysis/dos_energy_data.csv",
+      "source_sha256": "7b5ad5d5ac6e3df14e1850d83ee65f85a01dd6df1aba9b3635a11de374e3d002",
+      "rows": 2002,
+      "columns": [
+        "energy_relative_VBM_eV",
+        "Mg_states_per_eV_per_MgO",
+        "O_states_per_eV_per_MgO",
+        "total_states_per_eV_per_MgO"
+      ]
+    },
+    {
+      "file": "mgo_dos_summary.csv",
+      "source_relative_to_investigation": "11_MgO_density_of_states/analysis/dos_analysis_summary.csv",
+      "source_sha256": "deb92fd9550c1bdabf61adfd99ab68692819ddc5331227ac65347ad5bb93e9f3",
+      "rows": 2,
+      "columns": [
+        "structure",
+        "program_selected_total_states",
+        "sampled_curve_total_integral",
+        "sampled_curve_total_deviation_percent",
+        "program_selected_occupied_O_percent"
+      ]
+    },
+    {
+      "file": "mgo_band_gaps.csv",
+      "source_relative_to_investigation": "10_MgO_band_structures/analysis/band_edge_summary.csv",
+      "source_sha256": "e1e5c8c7ab8643f149ccfbc7ef74c968de34e1b9459d7a8c6a35ffab00e76cbc",
+      "rows": 3,
+      "columns": [
+        "job",
+        "sampled_gap_eV",
+        "minimum_sampled_direct_gap_eV",
+        "vbm_location",
+        "cbm_location",
+        "path"
+      ]
+    },
+    {
+      "file": "si_dos.csv",
+      "source_relative_to_investigation": "17_Si_density_of_states/analysis/dos_energy_data.csv",
+      "source_sha256": "5f603eabaa93e9f177554816121b3a0b4415196c0fdbe4db195d05f35b45a2f5",
+      "rows": 4004,
+      "columns": [
+        "method",
+        "energy_relative_VBM_eV",
+        "Si1_states_per_eV_per_primitive_cell",
+        "Si2_states_per_eV_per_primitive_cell",
+        "total_states_per_eV_per_primitive_cell"
+      ]
+    },
+    {
+      "file": "si_dos_summary.csv",
+      "source_relative_to_investigation": "17_Si_density_of_states/analysis/dos_analysis_summary.csv",
+      "source_sha256": "b795d95e5f1cd6d83616c11c6eaab91a38259034b67d53d26673adfea59e2afe",
+      "rows": 2,
+      "columns": [
+        "method",
+        "program_selected_states",
+        "curve_integral_states",
+        "curve_integral_deviation_percent",
+        "program_occupied_valence_states",
+        "max_Si1_minus_Si2_states_per_hartree"
+      ]
+    },
+    {
+      "file": "be_dos.csv",
+      "source_relative_to_investigation": "21_Be_density_of_states/analysis/dos_energy_data.csv",
+      "source_sha256": "ca5c623b5e0d835a6158eaffd120bd17da9cb6d4e7ba4aa9a269e561223a328b",
+      "rows": 16016,
+      "columns": [
+        "job",
+        "projection",
+        "energy_relative_NEWK_EF_eV",
+        "DOS_states_per_eV_per_cell"
+      ]
+    },
+    {
+      "file": "be_dos_summary.csv",
+      "source_relative_to_investigation": "21_Be_density_of_states/analysis/dos_analysis_summary.csv",
+      "source_sha256": "00c2c3752014a4c8d5bf25e4215ef3195a6bf3462b961bbba579f5df9e406a44",
+      "rows": 2,
+      "columns": [
+        "key",
+        "printed_selected_states",
+        "sampled_selected_states",
+        "nominal_valence_electrons",
+        "sampled_below_EF_states",
+        "total_DOS_at_EF_states_per_eV_cell"
+      ]
+    },
+    {
+      "file": "be_orbital_weights.csv",
+      "source_relative_to_investigation": "21_Be_density_of_states/analysis/dos_projection_integrals.csv",
+      "source_sha256": "5c55ae4565ad9e94cefa81e2d5aa03f7cc2fc18fcbc5972bb74e91d17b276480",
+      "rows": 8,
+      "columns": [
+        "job",
+        "projection",
+        "projection_AOs",
+        "printed_full_window_weight_states",
+        "DOS_at_EF_states_per_eV_cell",
+        "negative_samples"
+      ]
+    },
+    {
+      "file": "mgo_density.csv",
+      "source_relative_to_investigation": "12_MgO_electron_density/analysis/density_grid.csv",
+      "source_sha256": "caf91bdac681a2e77334cd8c27945b51253c1f7df868511c1fa818cb3ad5f701",
+      "rows": 4225,
+      "columns": [
+        "x_angstrom",
+        "y_angstrom",
+        "z_angstrom",
+        "electron_density_per_bohr3"
+      ]
+    },
+    {
+      "file": "si_density.csv",
+      "source_relative_to_investigation": "18_Si_electron_density/analysis/density_grid.csv",
+      "source_sha256": "44ed3db1ae66a52b536b41ba4032bdd7bdc4233ef55c7aaee62c21d2c43d9791",
+      "rows": 4225,
+      "columns": [
+        "x_angstrom",
+        "y_angstrom",
+        "z_angstrom",
+        "electron_density_per_bohr3"
+      ]
+    },
+    {
+      "file": "be_density.csv",
+      "source_relative_to_investigation": "22_Be_electron_density/analysis/density_grid.csv",
+      "source_sha256": "12583331763200f04e2c153a5219b8465fb3cacfd8cf5871fbed59974a68cc56",
+      "rows": 3835,
+      "columns": [
+        "basal_distance_angstrom",
+        "z_angstrom",
+        "electron_density_per_bohr3"
+      ]
+    },
+    {
+      "file": "urea_density.csv",
+      "source_relative_to_investigation": "29_Urea_electron_density/analysis/density_grid.csv",
+      "source_sha256": "0387e635d4c979ecd17c010c7ffcebdd63dbe407f92ef0d3b9904db461f5a71a",
+      "rows": 40400,
+      "columns": [
+        "method",
+        "y_angstrom",
+        "z_angstrom",
+        "density_electrons_per_bohr3"
+      ]
+    },
+    {
+      "file": "material_bands.csv",
+      "material": "MgO",
+      "source_relative_to_investigation": "10_MgO_band_structures/analysis/band_eigenvalues.csv",
+      "source_sha256": "e38c8df43b1a48d8abd210c5bbb159845370fe1808508c57c7f78fd3093d13a5",
+      "selected_rows": 488,
+      "transformation": "Column renaming only; energy zero explicit in each row; selected core bands omitted."
+    },
+    {
+      "file": "material_bands.csv",
+      "material": "Si",
+      "source_relative_to_investigation": "16_Si_band_structures/analysis/band_eigenvalues.csv",
+      "source_sha256": "22bf32d0b6d9b432449ffc84842ea72fc2ae81f018e10b88973f563b06261574",
+      "selected_rows": 1920,
+      "transformation": "Column renaming only; energy zero explicit in each row; selected core bands omitted."
+    },
+    {
+      "file": "material_bands.csv",
+      "material": "Be",
+      "source_relative_to_investigation": "20_Be_band_structures/analysis/band_eigenvalues.csv",
+      "source_sha256": "99031e6d0fe908fecef0e2d32b7caa6810c88afc85c5287dc3ccd4ec9e45c1ea",
+      "selected_rows": 2400,
+      "transformation": "Column renaming only; energy zero explicit in each row; selected core bands omitted."
+    },
+    {
+      "file": "material_bands.csv",
+      "material": "Urea",
+      "source_relative_to_investigation": "26_Urea_band_structures/analysis/band_eigenvalues.csv",
+      "source_sha256": "b8bcb98b2a5264682681a76878cadad7c5ecd47b4eb0001c2603cf32d7eb38f6",
+      "selected_rows": 3840,
+      "transformation": "Column renaming only; energy zero explicit in each row; selected core bands omitted."
+    },
+    {
+      "file": "material_bands.csv",
+      "material": "Graphene",
+      "source_relative_to_investigation": "30_Graphene_band_structures/analysis/Graphene_Q2_eigenvalues.csv",
+      "source_sha256": "cc019b1419529b40b520101bcceb091e684df818a7fcf3cee51023b75d1f94ea",
+      "selected_rows": 360,
+      "transformation": "Column renaming only; energy zero explicit in each row; selected core bands omitted."
     }
-  ]
+  ],
+  "expanded_coverage": "12 December 2026: comparative basis, geometry, energy scaling, polymorph, band, projected-DOS, density, molecular/crystal and sampling analyses, matched to the submitted scientific report."
 }

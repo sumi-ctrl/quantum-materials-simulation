@@ -1,0 +1,4 @@
+job,sampled_gap_eV,minimum_sampled_direct_gap_eV,vbm_location,cbm_location,path
+Fm-3m bands 1-14,19.96891252829568,19.96891252829568,Γ,Γ,Γ–X–W–L–Γ
+Fm-3m bands 7-14,19.96891252829568,19.96891252829568,Γ,Γ,Γ–X–W–L–Γ
+Pm-3m bands 7-14,16.773397807271394,18.17426718260074,M,Γ,Γ–X–M–Γ–R–X|M–R

@@ -1,0 +1,4 @@
+basis,conventional_a_angstrom,reference_a_angstrom,signed_deviation_percent,geometry_points,total_SCF_cycles,convergence_mode,all_four_final_tests_printed_and_passed,wall_time_seconds
+STO-3G,5.23616350,5.4307,-3.582162520485388623934299446,8,37,all_four_tests,True,83.59101560001727
+STO-6G,5.23191029,5.4307,-3.660480416889167142357338833,8,37,gradient_and_energy_warning,False,1304.709533300018
+POB-DZVP,5.46115045,5.4307,0.5607094849651057874675456203,4,24,all_four_tests,True,107.2592341999989

@@ -1,0 +1,3 @@
+method,program_selected_states,curve_integral_states,curve_integral_deviation_percent,program_occupied_valence_states,max_Si1_minus_Si2_states_per_hartree
+HF,16.0,15.710200849236518,-1.8112446922717629,8.0,0.0
+B3LYP,16.0,15.699641147406467,-1.87724282870958,8.0,0.0
